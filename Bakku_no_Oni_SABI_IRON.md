@@ -1,0 +1,39 @@
+[![](../blob/main/libraries/DOWNLOAD.png?raw=true)](https://archive.org/details/bakku-no-oni-sabi.-7z "clickit")
+
+IRON-01.jpg | IRON-02.jpg
+:-------------------------:|:-------------------------:
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/01.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/02.jpg?raw=true)
+IRON-03.jpg | IRON-04.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/03.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/04.jpg?raw=true)
+IRON-05.jpg | IRON-06.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/05.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/06.jpg?raw=true)
+IRON-07.jpg | IRON-08.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/07.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/08.jpg?raw=true)
+IRON-09.jpg | IRON-10.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/09.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/10.jpg?raw=true)
+IRON-11.jpg | IRON-12.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/11.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/12.jpg?raw=true)
+IRON-13.jpg | IRON-14.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/13.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/14.jpg?raw=true)
+IRON-15.jpg | IRON-16.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/15.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/16.jpg?raw=true)
+IRON-17.jpg | IRON-18.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/17.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/18.jpg?raw=true)
+IRON-19.jpg | IRON-20.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/19.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/20.jpg?raw=true)
+IRON-21.jpg | IRON-22.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/21.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/22.jpg?raw=true)
+IRON-23.jpg | IRON-24.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/23.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/24.jpg?raw=true)
+IRON-25.jpg | IRON-26.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/25.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/26.jpg?raw=true)
+IRON-27.jpg | IRON-28.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/27.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/28.jpg?raw=true)
+IRON-29.jpg | IRON-30.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/29.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/30.jpg?raw=true)
+IRON-31.jpg | IRON-32.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/31.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/32.jpg?raw=true)
+IRON-33.jpg | IRON-34.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/33.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/34.jpg?raw=true)
+IRON-35.jpg | IRON-36.jpg
+![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/35.jpg?raw=true) | ![](../blob/main/libraries/Bakku_no_Oni_SABI/IRON/36.jpg?raw=true)
